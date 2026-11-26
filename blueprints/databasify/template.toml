@@ -1,0 +1,31 @@
+[variables]
+main_domain = "${domain}"
+app_key = "${base64:32}"
+reverb_app_id = "${hash:8}"
+reverb_app_key = "${hash:32}"
+reverb_app_secret = "${hash:64}"
+db_password = "${password:32}"
+
+[config]
+[[config.domains]]
+serviceName = "databasify"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+APP_URL = "https://${main_domain}"
+APP_KEY = "base64:${app_key}"
+REVERB_APP_ID = "${reverb_app_id}"
+REVERB_APP_KEY = "${reverb_app_key}"
+REVERB_APP_SECRET = "${reverb_app_secret}"
+DB_DATABASE = "databasify"
+DB_USERNAME = "databasify"
+DB_PASSWORD = "${db_password}"
+MAIL_MAILER = "smtp"
+MAIL_SCHEME = "null"
+MAIL_HOST = ""
+MAIL_PORT = "587"
+MAIL_USERNAME = ""
+MAIL_PASSWORD = ""
+MAIL_FROM_ADDRESS = "databasify@${main_domain}"
+MAIL_FROM_NAME = "Databasify"

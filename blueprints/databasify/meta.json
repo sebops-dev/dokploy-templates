@@ -1,0 +1,13 @@
+{
+  "id": "databasify",
+  "name": "Databasify",
+  "version": "latest",
+  "description": "Databasify is an open-source control panel for PostgreSQL, MySQL, MariaDB, MongoDB, Valkey and Redis. This template runs the panel with its own PostgreSQL. Database nodes are created afterward on other Linux servers over SSH.",
+  "logo": "databasify.svg",
+  "links": {
+    "github": "https://github.com/databasifylabs/databasify",
+    "website": "https://databasify.io/",
+    "docs": "https://docs.databasify.io/"
+  },
+  "tags": ["database", "dbaas", "postgresql", "mysql", "mongodb", "redis"]
+}
